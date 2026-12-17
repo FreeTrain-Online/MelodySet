@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="Shift_JIS" ?>
+<contribution type="trainDepartureBell" id="{CyberExpress1703d-hatsumelo-oppai}">
+	<name>おっぱいぷる～んぷるん</name>
+	<sound href="oppai/oppai.wav" />
+	<composer>アドルフ・ヒトラー</composer>
+	<company>ナチス・ドイツ</company>
+	<station>ベルリン</station>
+	<track>総統専用地下壕</track>
+	<description>映画「ヒトラー ～最期の12日間～」に登場する有名な空耳</description>
+</contribution>
+
+<contribution type="trainDepartureBell" id="{CyberExpress1703d-hatsumelo-daikkiraida}">
+	<name>大っ嫌いだ！</name>
+	<sound href="oppai/daikkiraida.wav" />
+</contribution>
+
+<contribution type="trainDepartureBell" id="{CyberExpress1703d-hatsumelo-chikushoume}">
+	<name>ちくしょーめ！！！</name>
+	<sound href="oppai/chikushoume.wav" />
+</contribution>
+
+<contribution type="trainDepartureBell" id="{CyberExpress1703d-hatsumelo-baka}">
+	<name>バーカ！</name>
+	<sound href="oppai/baka.wav" />
+</contribution>
+
+<contribution type="trainDepartureBell" id="{CyberExpress1703d-hatsumelo-borsch}">
+	<name>ボルシッチ！！！</name>
+	<sound href="oppai/borsch.wav" />
+</contribution>

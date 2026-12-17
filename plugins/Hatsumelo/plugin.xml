@@ -1,0 +1,1288 @@
+<?xml version="1.0" encoding="Shift_JIS"?>
+<plug-in>
+	<title>♪発メロセット♪</title>
+	<author>いっちー</author>
+	<homepage>http://www.geocities.jp/cyber_express_1703d/freetrain/FT_plugin.html</homepage>
+	
+	<contribution type="trainDepartureBell" id="{607AA03D-4203-459E-A835-saitamasaitama}">
+		<name>さ　い　た　ま　～</name>
+		<sound href="saitama-.wav" />
+	</contribution>
+
+
+	<contribution type="trainDepartureBell" id="{607AA03D-4203-459E-A835-F4067A321331J}">
+		<name>営団南北線北行</name>
+		<sound href="eidan3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{607AA03D-4203-459E-A835-F4067A321331K}">
+		<name>営団南北線南行</name>
+		<sound href="eidan11.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{607AA03D-4204-459E-A835-F4067A321331J}">
+		<name>仙台駅新幹線ホーム</name>
+		<sound href="sendai12.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{607AA03D-4204-459E-A835-F4067A321331J}-2">
+		<name>函館駅</name>
+		<sound href="hakodate.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{607AA03D-4204-459E-A835-F4067A321331J}-3">
+		<name>酒田駅接近メロディー</name>
+		<sound href="sakata.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-E2EC9EE4B81D}">
+		<name>Cappuccino</name>
+		<sound href="abiko2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000001}">
+		<name>すすきの高原</name>
+		<sound href="abiko4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000002}">
+		<name>光と風と</name>
+		<sound href="abiko6.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000003}">
+		<name>くるみ遊び</name>
+		<sound href="abiko7.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000203}">
+		<name>twilight</name>
+		<sound href="abiko8.wav" />
+	</contribution>
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000004}">
+		<name>雪解け間近</name>
+		<sound href="ageo1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000005}">
+		<name>小川のせせらぎ</name>
+		<sound href="ageo3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000006}">
+		<name>あざみ野</name>
+		<sound href="funabashi3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000386}">
+		<name>御茶ノ水駅4番線他</name>
+		<sound href="gokankobo1a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000007}">
+		<name>根岸線北行</name>
+		<sound href="gokankobo2a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000207}">
+		<name>根岸線南行</name>
+		<sound href="gokankobo5a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000008}">
+		<name>八王子駅5番線</name>
+		<sound href="gokankobo3c.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000208}">
+		<name>桶川駅</name>
+		<sound href="gokankobo3a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000009}">
+		<name>東京駅京浜東北線</name>
+		<sound href="gokankobo4a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000010}">
+		<name>東京駅山手線</name>
+		<sound href="gokankobo5c.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000011}">
+		<name>御茶ノ水駅2番線</name>
+		<sound href="gokankobo7c.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000012}">
+		<name>東京駅1番線他</name>
+		<sound href="gokankobo8a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000013}">
+		<name>御茶ノ水駅3番線</name>
+		<sound href="gokankobo9a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000014}">
+		<name>シンコペーション</name>
+		<sound href="higashiomiya1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000015}">
+		<name>北陸地方</name>
+		<sound href="hokuriku-d.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000016}">
+		<name>dance on</name>
+		<sound href="hoshakuji2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000017}">
+		<name>新たな季節</name>
+		<sound href="isesaki.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000018}">
+		<name>夏の雲(糸魚川駅)</name>
+		<sound href="itoigawa.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000020}">
+		<name>蒲田行進曲1</name>
+		<sound href="kamataN.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000021}">
+		<name>蒲田行進曲2</name>
+		<sound href="kamataS.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000022}">
+		<name>川越駅</name>
+		<sound href="kawagoe.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000023}">
+		<name>北千住駅1番線</name>
+		<sound href="kitasenju1c.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000023}">
+		<name>旧北千住駅1番線</name>
+		<sound href="kitasenju1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000024}">
+		<name>北千住駅2番線</name>
+		<sound href="kitasenju2b.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000025}">
+		<name>北千住駅3番線</name>
+		<sound href="kitasenju3b.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000027}">
+		<name>牧場の朝</name>
+		<sound href="kuki3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000028}">
+		<name>水戸駅3･4番線(日本庭園の水と草木)</name>
+		<sound href="mitoB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000030}">
+		<name>夏が来れば</name>
+		<sound href="musashi-takahagi1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000031}">
+		<name>Sunrise</name>
+		<sound href="nippori3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000032}">
+		<name>線路の彼方</name>
+		<sound href="nippori4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000033}">
+		<name>bellの響き</name>
+		<sound href="okabe.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000034}">
+		<name>大阪環状線発車</name>
+		<sound href="osakaloop-d.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000035}">
+		<name>大崎駅1番線</name>
+		<sound href="osaki1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000036}">
+		<name>相模線</name>
+		<sound href="sagami2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000037}">
+		<name>朝の静けさ</name>
+		<sound href="saitama-shintoshin3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000038}">
+		<name>秋桜</name>
+		<sound href="shimmachi.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000039}">
+		<name>品川駅3番線</name>
+		<sound href="shinagawa3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000040}">
+		<name>farewell</name>
+		<sound href="shinjuku02.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000041}">
+		<name>遠い青空</name>
+		<sound href="shinjuku03.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000042}">
+		<name>夏色の時間</name>
+		<sound href="shinjuku04.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000043}">
+		<name>美しき丘</name>
+		<sound href="shinjuku05.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000026}">
+		<name>See you again</name>
+		<sound href="kobuchizawa2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000044}">
+		<name>海岸通り</name>
+		<sound href="shinjuku07.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000045}">
+		<name>小川のせせらぎ</name>
+		<sound href="shinjuku09.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-000000000x}">
+		<name>木々の目覚め</name>
+		<sound href="shinjuku10.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000047}">
+		<name>メロディ(ショート)</name>
+		<sound href="musashinoA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000047}">
+		<name>メロディ(ロング)</name>
+		<sound href="fuchuu3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000048}">
+		<name>旧府中本町駅3番線</name>
+		<sound href="fuchuu3-2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000046}">
+		<name>Water Crown</name>
+		<sound href="shisui2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000048}">
+		<name>アマリリス</name>
+		<sound href="tachikawa4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000049}">
+		<name>春待ち風</name>
+		<sound href="tachikawa8a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000250}">
+		<name>鉄腕アトム1</name>
+		<sound href="takadanobaba1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000050}">
+		<name>鉄腕アトム2</name>
+		<sound href="takadanobaba2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000051}">
+		<name>四季 第一楽章「春」</name>
+		<sound href="takao2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000052}">
+		<name>四季 第三楽章「秋」</name>
+		<sound href="takao4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000053}">
+		<name>風と共に</name>
+		<sound href="teichiku114.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000054}">
+		<name>煌めく街並み</name>
+		<sound href="teichiku135.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000055}">
+		<name>airy</name>
+		<sound href="teichiku201.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000056}">
+		<name>コーラルリーフ</name>
+		<sound href="teichiku221.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000057}">
+		<name>星空の下</name>
+		<sound href="teichiku226.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000058}">
+		<name>南風の行方</name>
+		<sound href="teichiku229.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000059}">
+		<name>春一番</name>
+		<sound href="teichiku231.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000060}">
+		<name>スプリングボックス(ロング)</name>
+		<sound href="teichiku232.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000061}">
+		<name>スプリングボックス(ショート)</name>
+		<sound href="teichiku232-2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000062}">
+		<name>東北新幹線車内メロディー</name>
+		<sound href="tohoku.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000019}">
+		<name>上越新幹線車内メロディー</name>
+		<sound href="joetsu.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000063}">
+		<name>ムーンリバー</name>
+		<sound href="tohoku3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000064}">
+		<name>すみれの花咲く頃</name>
+		<sound href="tohoku6.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000065}">
+		<name>ホリディ</name>
+		<sound href="totsuka4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000166}">
+		<name>Cielo Estrellado</name>
+		<sound href="toyomedialinks3b.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000067}">
+		<name>Verde Rayo</name>
+		<sound href="toyomedialinks4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000068}">
+		<name>安中榛名駅</name>
+		<sound href="toyomedialinks5.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000069}">
+		<name>Sunny Islands</name>
+		<sound href="ujiie2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000070}">
+		<name>春</name>
+		<sound href="unipex2c.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000071}">
+		<name>清流</name>
+		<sound href="unipex3b.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000072}">
+		<name>高原(低音)</name>
+		<sound href="unipex5b.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000272}">
+		<name>高原(高音)</name>
+		<sound href="unipex5c.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000073}">
+		<name>こころ</name>
+		<sound href="unipex7.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000074}">
+		<name>四季-愛しき子供たちへ(ロング)</name>
+		<sound href="unipex8.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000075}">
+		<name>四季-愛しき子供たちへ(ショート)</name>
+		<sound href="unipex8-2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000076}">
+		<name>花笠音頭</name>
+		<sound href="yamagata.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000077}">
+		<name>古いオルゴール</name>
+		<sound href="yoyogi4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000301}">
+		<name>花と空</name>
+		<sound href="abiko5.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000302}">
+		<name>あおば通(ロング)</name>
+		<sound href="aobadori.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000303}">
+		<name>Boso View Express車内</name>
+		<sound href="boso.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000304}">
+		<name>茅ヶ崎6番線</name>
+		<sound href="chigasaki.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000305}">
+		<name>JR北海道車内メロディー</name>
+		<sound href="dc3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000306}">
+		<name>カシオペア車内メロディー</name>
+		<sound href="east3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000307}">
+		<name>鉄道唱歌車内メロディー1</name>
+		<sound href="east4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000308}">
+		<name>485系車内メロディー(春の歌)</name>
+		<sound href="east5.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000309}">
+		<name>485系車内メロディー(春)</name>
+		<sound href="east6.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000310}">
+		<name>485系車内メロディー(主よ人の望みの喜びよ)</name>
+		<sound href="east7.wav" />
+	</contribution>
+
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000311}">
+		<name>485系車内メロディー(美しく青きドナウ)</name>
+		<sound href="east8.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000312}">
+		<name>藤沢駅4番線</name>
+		<sound href="fujisawaA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000313}">
+		<name>藤沢駅3番線</name>
+		<sound href="fujisawaB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000313}-2">
+		<name>登戸駅</name>
+		<sound href="noborito1.wav" />
+	</contribution>
+	
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000314}">
+		<name>189系車内メロディー(ふるさと)</name>
+		<sound href="furusato.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000315}">
+		<name>東京駅2番線</name>
+		<sound href="gokankobo1c.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000316}">
+		<name>吹上駅</name>
+		<sound href="gokankobo4c.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000317}">
+		<name>八王子駅1番線</name>
+		<sound href="gokankobo6a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000318}">
+		<name>長野駅12･14番線</name>
+		<sound href="gokankobo8c.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000318}-2">
+		<name>長野駅在来線発車メロディー</name>
+		<sound href="nagano1A.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000319}">
+		<name>松本駅</name>
+		<sound href="gokankobo8m.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000320}">
+		<name>原宿駅1番線</name>
+		<sound href="harajuku1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000321}">
+		<name>原宿駅2番線</name>
+		<sound href="harajuku2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000322}">
+		<name>日野駅1番線</name>
+		<sound href="hino1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000323}">
+		<name>スーパーひたち車内メロディー</name>
+		<sound href="hitachi.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000324}">
+		<name>いわき駅1･2番線(ます)</name>
+		<sound href="iwakiA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000325}">
+		<name>いわき駅3･4番線(楽興の時)</name>
+		<sound href="iwakiB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000326}">
+		<name>いわき駅5･6番線(春の歌)</name>
+		<sound href="iwakiC.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000326}-2">
+		<name>磯原駅(七つの子)</name>
+		<sound href="isohara1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000327}">
+		<name>313系発車チャイム</name>
+		<sound href="jr313.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000328}">
+		<name>甲府駅1番線</name>
+		<sound href="kawagoe1a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000329}">
+		<name>甲府駅2･3番線</name>
+		<sound href="kawagoe2a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000330}">
+		<name>川越線1</name>
+		<sound href="kawagoe3b.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000331}">
+		<name>川越線2</name>
+		<sound href="kawagoe4b.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000332}">
+		<name>東京駅京葉線(ショート)</name>
+		<sound href="keiyo.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000332}">
+		<name>東京駅京葉線(ロング)</name>
+		<sound href="keiyo2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000333}">
+		<name>水戸駅1･2番線(初夏の雪解けの小川のせせらぎ)</name>
+		<sound href="mitoA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000334}">
+		<name>水戸駅5･6番線(大都会の雑踏の中で聞こえるチャイム)</name>
+		<sound href="mitoC.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000335}">
+		<name>水戸駅7番線(太平洋の海岸での生命の誕生)</name>
+		<sound href="mitoD.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000336}">
+		<name>成田空港駅</name>
+		<sound href="narita-airport.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000337}">
+		<name>のぞみ車内メロディー1</name>
+		<sound href="nozomi1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000338}">
+		<name>のぞみ車内メロディー2</name>
+		<sound href="nozomi2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000339}">
+		<name>大崎駅2番線(海の駅)</name>
+		<sound href="osaki2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000340}">
+		<name>大崎駅3番線</name>
+		<sound href="osaki3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000341}">
+		<name>大崎駅4番線</name>
+		<sound href="osaki4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000341}-2">
+		<name>柏駅1番線</name>
+		<sound href="kashiwa1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000341}-3">
+		<name>柏駅3番線</name>
+		<sound href="kashiwa3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000342}">
+		<name>希望のまち1</name>
+		<sound href="saitama1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000343}">
+		<name>希望のまち2(ロング)</name>
+		<sound href="saitama2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000344}">
+		<name>希望のまち2(ショート)</name>
+		<sound href="saitama2-2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000345}">
+		<name>仙台駅在来線(ロング)</name>
+		<sound href="sendai_lA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000346}">
+		<name>花のほころび</name>
+		<sound href="shibuya2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000347}">
+		<name>品川駅鉄道唱歌</name>
+		<sound href="shinagawa.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000348}">
+		<name>189系車内メロディー(信濃の国)</name>
+		<sound href="shinano.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000349}">
+		<name>Mellow time</name>
+		<sound href="shinjuku01.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000350}">
+		<name>189系車内メロディー(ちょっとだけストレンジャー)</name>
+		<sound href="stranger.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000351}">
+		<name>雀宮駅1番線</name>
+		<sound href="suzumenomiyaA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000352}">
+		<name>雀宮駅2番線</name>
+		<sound href="suzumenomiyaB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000353}">
+		<name>189系車内メロディー(武田節)</name>
+		<sound href="takeda.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000354}">
+		<name>鉄道唱歌車内メロディー2</name>
+		<sound href="tennoji.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000455}">
+		<name>浜千鳥</name>
+		<sound href="tohoku2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000355}">
+		<name>アマリリス(テンポが速い)</name>
+		<sound href="tohoku5A.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000356}">
+		<name>ひかり車内メロディー1</name>
+		<sound href="tokaido1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000357}">
+		<name>ひかり車内メロディー2</name>
+		<sound href="tokaido2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000358}">
+		<name>Cielo Estrellado(上野駅)</name>
+		<sound href="toyomedialinks3l.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000359}">
+		<name>Verde Rayo(高音)</name>
+		<sound href="toyomedialinks4e.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000360}">
+		<name>拝島駅5番線</name>
+		<sound href="toyomedialinks6.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000361}">
+		<name>きらきら星変奏曲</name>
+		<sound href="tsuchiuraA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000362}">
+		<name>ロンド K.485</name>
+		<sound href="tsuchiuraB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000363}">
+		<name>せせらぎ</name>
+		<sound href="unipex1b.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000364}">
+		<name>雲を友として</name>
+		<sound href="unipex4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000365}">
+		<name>草原</name>
+		<sound href="unipex6a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000366}">
+		<name>189系車内メロディー(雪山賛歌)</name>
+		<sound href="yukiyama.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000367}">
+		<name>スーパーあずさ車内メロディー</name>
+		<sound href="651-ch1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000368}">
+		<name>JR九州車内メロディー(3音)</name>
+		<sound href="jrk_chime_a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000369}">
+		<name>ドラえもん海底列車車内メロディー</name>
+		<sound href="kaikyochimeb.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000370}">
+		<name>客車標準車内メロディー</name>
+		<sound href="pc_chime.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}">
+		<name>サンダーバード車内メロディー</name>
+		<sound href="C681.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}-2">
+		<name>はるか車内メロディー(始発駅)</name>
+		<sound href="haruka1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}-3">
+		<name>はるか車内メロディー(途中駅)</name>
+		<sound href="haruka2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}-4">
+		<name>スーパーはくと車内メロディー1</name>
+		<sound href="hakuto1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}-5">
+		<name>スーパーはくと車内メロディー2</name>
+		<sound href="hakuto2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000372}">
+		<name>スーパー北斗車内メロディー</name>
+		<sound href="d281_chime.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000372}-2">
+		<name>スーパー北斗車内メロディー(到着時)</name>
+		<sound href="hokkaido1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000373}">
+		<name>あさぎり車内メロディー(5音)</name>
+		<sound href="371asagiri-1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000374}">
+		<name>ワイドビュー車内メロディー</name>
+		<sound href="atami.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000375}">
+		<name>A Sea Bird (石巻駅平日)</name>
+		<sound href="ishinomaki.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000376}">
+		<name>Sea Green (石巻駅休日)</name>
+		<sound href="ishinomaki2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000377}">
+		<name>営団茅場町</name>
+		<sound href="kayabacho4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000378}">
+		<name>東武日光駅(ロング)</name>
+		<sound href="nikko.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000379}">
+		<name>東武日光駅(ショート)</name>
+		<sound href="nikko2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000380}">
+		<name>東武浅草駅(ロング)</name>
+		<sound href="asakusa.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000381}">
+		<name>東武浅草駅(ショート)</name>
+		<sound href="asakusa2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000382}">
+		<name>AIZUその名の情熱</name>
+		<sound href="aizu.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000383}">
+		<name>223系車内メロディー(ロング)</name>
+		<sound href="223-chb.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000384}">
+		<name>223系車内メロディー(ショート)</name>
+		<sound href="223-cha.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000385}">
+		<name>JR四国車内メロディー</name>
+		<sound href="jrs-ch1b.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000386}">
+		<name>Water Crown(姉ヶ崎)</name>
+		<sound href="anegasaki.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000387}">
+		<name>金町駅1番線</name>
+		<sound href="kanamachi1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000388}">
+		<name>金町駅2番線</name>
+		<sound href="kanamachi2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000389}">
+		<name>上諏訪駅他</name>
+		<sound href="kamisuwa3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000390}">
+		<name>軽井沢駅他</name>
+		<sound href="karuizawa.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000391}">
+		<name>福山駅(百万本のバラ)</name>
+		<sound href="fukuyamaA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000392}">
+		<name>福山駅(海)</name>
+		<sound href="fukuyamaB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000393}">
+		<name>福山駅(もみじ)</name>
+		<sound href="fukuyamaC.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000394}">
+		<name>福山駅(スキー)</name>
+		<sound href="fukuyamaD.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000395}">
+		<name>笠岡駅(がんばれカブトガニ)</name>
+		<sound href="kasaokaA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000396}">
+		<name>笠岡駅(大島の傘踊り)</name>
+		<sound href="kasaokaB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000397}">
+		<name>広島駅1</name>
+		<sound href="hiroshimaA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000398}">
+		<name>広島駅2</name>
+		<sound href="hiroshimaB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000399}">
+		<name>広島駅3</name>
+		<sound href="hiroshimaC.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000400}">
+		<name>広島駅4</name>
+		<sound href="hiroshimaD.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000401}">
+		<name>岡山駅(いい日旅立ち)</name>
+		<sound href="okayamaA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000402}">
+		<name>岡山駅(汽車)</name>
+		<sound href="okayamaB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000403}">
+		<name>岡山駅(瀬戸の花嫁)</name>
+		<sound href="okayamaC.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000404}">
+		<name>岡山駅(線路は続くよどこまでも)</name>
+		<sound href="okayamaD.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000405}">
+		<name>岡山駅(桃太郎)</name>
+		<sound href="okayamaE.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000406}">
+		<name>尾道駅(ふるさと)</name>
+		<sound href="onomichi1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000407}">
+		<name>尾道駅(われは海の子)</name>
+		<sound href="onomichi2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000408}">
+		<name>防府駅到着メロディー</name>
+		<sound href="hofu-a.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000409}">
+		<name>関西空港駅普通・快速発車メロディー</name>
+		<sound href="kanku-3d.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000410}">
+		<name>関西空港駅普通・特急はるか発車メロディー</name>
+		<sound href="kanku-4d.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000411}">
+		<name>三原駅</name>
+		<sound href="mihara.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000411}-2">
+		<name>宇野駅</name>
+		<sound href="uno.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000501}">
+		<name>関東鉄道</name>
+		<sound href="kantetsu.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000502}">
+		<name>京急接近メロディー1</name>
+		<sound href="keikyuA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000503}">
+		<name>京急接近メロディー2</name>
+		<sound href="keikyuB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000504}">
+		<name>西武発車メロディー1</name>
+		<sound href="seibuA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000505}">
+		<name>西武発車メロディー2</name>
+		<sound href="seibuB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000506}">
+		<name>西武発車メロディー3</name>
+		<sound href="seibuC.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000507}">
+		<name>西武発車メロディー4</name>
+		<sound href="seibuD.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000508}">
+		<name>西武発車メロディー5</name>
+		<sound href="seibuE.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000509}">
+		<name>西武発車メロディー6</name>
+		<sound href="seibuF.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000510}">
+		<name>箱根登山鉄道1</name>
+		<sound href="hakonetozan1A.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000511}">
+		<name>箱根登山鉄道2</name>
+		<sound href="hakonetozan1B.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000512}">
+		<name>箱根登山鉄道3</name>
+		<sound href="hakonetozan2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000513}">
+		<name>小田急2000系乗車促進音</name>
+		<sound href="odakyu2000.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000514}">
+		<name>叡山電鉄発車メロディー</name>
+		<sound href="eizan.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000515}">
+		<name>京都市交通局東西線(醍醐寺の鶯)</name>
+		<sound href="ktozai1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000516}">
+		<name>京都市交通局東西線(春開き)</name>
+		<sound href="ktozai2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000517}">
+		<name>京都市交通局東西線(古都の朝靄)</name>
+		<sound href="ktozai3.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000518}">
+		<name>京都市交通局東西線(詩仙堂猪脅し)</name>
+		<sound href="ktozai4.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000519}">
+		<name>大阪市交通局1</name>
+		<sound href="osaka-d1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000520}">
+		<name>大阪市交通局2</name>
+		<sound href="osaka-d2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000521}">
+		<name>長堀鶴見緑地線1</name>
+		<sound href="nagahori1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000522}">
+		<name>長堀鶴見緑地線2</name>
+		<sound href="nagahori2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000523}">
+		<name>京阪電鉄一般列車発車メロディー</name>
+		<sound href="keihanA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000524}">
+		<name>京阪電鉄特急列車発車メロディー(牛若丸)</name>
+		<sound href="keihanB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000525}">
+		<name>阪急梅田駅京都線発車メロディー</name>
+		<sound href="hankyu_kyoto.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000526}">
+		<name>阪急梅田駅宝塚線発車メロディー</name>
+		<sound href="hankyu_takarazuka.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000527}">
+		<name>阪急梅田駅神戸線発車メロディー</name>
+		<sound href="hankyu_kobe.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000528}">
+		<name>阪神電鉄発車メロディー1</name>
+		<sound href="hanshin-1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000529}">
+		<name>阪神電鉄発車メロディー2</name>
+		<sound href="hanshin-2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000530}">
+		<name>泉北高速鉄道発車メロディー1</name>
+		<sound href="sembokuA.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000531}">
+		<name>泉北高速鉄道発車メロディー2</name>
+		<sound href="sembokuB.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000532}">
+		<name>神戸市交通局海岸線発車サイン音1</name>
+		<sound href="kobe_kaigan1d.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000533}">
+		<name>神戸市交通局海岸線発車サイン音2</name>
+		<sound href="kobe_kaigan2d.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000534}">
+		<name>アストラムライン発車メロディー</name>
+		<sound href="astram.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000535}">
+		<name>広島電鉄横川駅発車メロディー</name>
+		<sound href="hiroden.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000536}">
+		<name>伊予鉄道松山市駅発車メロディー</name>
+		<sound href="matsuyamashi.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000537}">
+		<name>伊予鉄道松山市駅1番線旧発車メロディー</name>
+		<sound href="matsuyamashi1.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000538}">
+		<name>伊予鉄道松山市駅2番線旧発車メロディー</name>
+		<sound href="matsuyamashi2.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000539}">
+		<name>伊予鉄道松山市駅3番線旧発車メロディー</name>
+		<sound href="matsuyamashi3.wav" />
+	</contribution>
+
+</plug-in>

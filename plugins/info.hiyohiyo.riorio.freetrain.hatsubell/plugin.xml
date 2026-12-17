@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="Shift_JIS"?>
+<plug-in>
+	<title>国鉄発車ベル</title>
+	<author>りおりお</author>
+	<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
+	
+	<contribution type="trainDepartureBell" id="{riorio-bell-2009-0207-jnrbell}">
+		<name>国鉄ベルA</name>
+		<sound href="JNR-bell.wav" />
+	</contribution>
+
+	<contribution type="trainDepartureBell" id="{riorio-bell-2009-0207-jnrbellB}">
+		<name>国鉄ベルB</name>
+		<sound href="JNR-bellB.wav" />
+	</contribution>
+
+</plug-in>

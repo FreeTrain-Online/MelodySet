@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="Shift_JIS" ?>
+
+<!-- 発メロプラグインのXML構造を示す -->
+<!DOCTYPE plugin [
+
+<!-- プラグイン内に登場するcontributionについて、配下のタグをまとめて記述する -->
+	<!ELEMENT contribution (name,sound,composer,company,station,track,description)>
+
+<!-- コントリビューションの構造を示す -->
+	<!ATTLIST  contribution type CDATA #REQUIRED>
+	<!ATTLIST  contribution id CDATA #REQUIRED>
+		<!ELEMENT name (#PCDATA)>	 <!-- 曲名 -->
+		<!ELEMENT sound (#PCDATA)>	 <!-- wavデータの指定 -->
+
+<!-- 曲に関する情報(ゲーム内では未実装) -->
+		<!ELEMENT composer (#PCDATA)>	 <!-- 曲の製作会社(または作曲者) -->
+		<!ELEMENT company (#PCDATA)>	 <!-- 曲が利用されている鉄道会社 -->
+		<!ELEMENT station (#PCDATA)>	 <!-- 主に利用される駅 -->
+		<!ELEMENT track (#PCDATA)>	 <!-- 番線、方面など -->
+		<!ELEMENT description (#PCDATA)> <!-- 曲の紹介 -->
+
+<!-- 外部実体宣言先のファイルパスを示す -->
+	<!ENTITY oppai SYSTEM "oppai/oppai.xml">
+
+]>
+
+<!-- 本文 -->
+<plugin>
+	<title>発車メロディープラグインRev.2</title>
+	<author>いっちー</author>
+	<homepage></homepage>
+
+<!-- 総統閣下シリーズ1 -->	&oppai;
+
+</plugin>
