@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin-set schemaVersion="1" id="exav-melody" version="1.0.0" sourceRevision="ed48e31ba9c41dd2a11f0aa7b0db93c43094a13b" profile="exav-melody">
+  <plugins root="plugins" discovery="immediate-children" encoding="utf-8" />
+  <credits defaultLocale="ja">
+    <locale lang="en">
+      <button>MelodySet credits</button>
+      <title>MelodySet credits</title>
+      <text>いっちー (Icchi) — Departure Melody Set
+りおりお (Riorio) — Japanese National Railways departure bells</text>
+    </locale>
+    <locale lang="ja">
+      <button>発車メロディーのクレジット</button>
+      <title>発車メロディーセットのクレジット</title>
+      <text>いっちー — ♪発メロセット♪
+りおりお — 国鉄発車ベル</text>
+    </locale>
+  </credits>
+  <notice path="README.md" />
+</plugin-set>
