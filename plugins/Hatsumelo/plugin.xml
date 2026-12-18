@@ -1,37 +1,37 @@
-<?xml version="1.0" encoding="Shift_JIS"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <plug-in>
-	<title>ô”­ƒƒƒZƒbƒgô</title>
-	<author>‚¢‚Á‚¿[</author>
+	<title>â™ªç™ºãƒ¡ãƒ­ã‚»ãƒƒãƒˆâ™ª</title>
+	<author>ã„ã£ã¡ãƒ¼</author>
 	<homepage>http://www.geocities.jp/cyber_express_1703d/freetrain/FT_plugin.html</homepage>
 	
 	<contribution type="trainDepartureBell" id="{607AA03D-4203-459E-A835-saitamasaitama}">
-		<name>‚³@‚¢@‚½@‚Ü@`</name>
+		<name>ã•ã€€ã„ã€€ãŸã€€ã¾ã€€ã€œ</name>
 		<sound href="saitama-.wav" />
 	</contribution>
 
 
 	<contribution type="trainDepartureBell" id="{607AA03D-4203-459E-A835-F4067A321331J}">
-		<name>‰c’c“ì–kü–ks</name>
+		<name>å–¶å›£å—åŒ—ç·šåŒ—è¡Œ</name>
 		<sound href="eidan3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{607AA03D-4203-459E-A835-F4067A321331K}">
-		<name>‰c’c“ì–kü“ìs</name>
+		<name>å–¶å›£å—åŒ—ç·šå—è¡Œ</name>
 		<sound href="eidan11.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{607AA03D-4204-459E-A835-F4067A321331J}">
-		<name>å‘ä‰wVŠ²üƒz[ƒ€</name>
+		<name>ä»™å°é§…æ–°å¹¹ç·šãƒ›ãƒ¼ãƒ </name>
 		<sound href="sendai12.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{607AA03D-4204-459E-A835-F4067A321331J}-2">
-		<name>”ŸŠÙ‰w</name>
+		<name>å‡½é¤¨é§…</name>
 		<sound href="hakodate.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{607AA03D-4204-459E-A835-F4067A321331J}-3">
-		<name>Žð“c‰wÚ‹ßƒƒƒfƒB[</name>
+		<name>é…’ç”°é§…æŽ¥è¿‘ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="sakata.wav" />
 	</contribution>
 
@@ -41,17 +41,17 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000001}">
-		<name>‚·‚·‚«‚Ì‚Œ´</name>
+		<name>ã™ã™ãã®é«˜åŽŸ</name>
 		<sound href="abiko4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000002}">
-		<name>Œõ‚Æ•—‚Æ</name>
+		<name>å…‰ã¨é¢¨ã¨</name>
 		<sound href="abiko6.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000003}">
-		<name>‚­‚é‚Ý—V‚Ñ</name>
+		<name>ãã‚‹ã¿éŠã³</name>
 		<sound href="abiko7.wav" />
 	</contribution>
 
@@ -60,77 +60,77 @@
 		<sound href="abiko8.wav" />
 	</contribution>
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000004}">
-		<name>á‰ð‚¯ŠÔ‹ß</name>
+		<name>é›ªè§£ã‘é–“è¿‘</name>
 		<sound href="ageo1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000005}">
-		<name>¬ì‚Ì‚¹‚¹‚ç‚¬</name>
+		<name>å°å·ã®ã›ã›ã‚‰ãŽ</name>
 		<sound href="ageo3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000006}">
-		<name>‚ ‚´‚Ý–ì</name>
+		<name>ã‚ã–ã¿é‡Ž</name>
 		<sound href="funabashi3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000386}">
-		<name>Œä’ƒƒm…‰w4”Ôü‘¼</name>
+		<name>å¾¡èŒ¶ãƒŽæ°´é§…4ç•ªç·šä»–</name>
 		<sound href="gokankobo1a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000007}">
-		<name>ªŠÝü–ks</name>
+		<name>æ ¹å²¸ç·šåŒ—è¡Œ</name>
 		<sound href="gokankobo2a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000207}">
-		<name>ªŠÝü“ìs</name>
+		<name>æ ¹å²¸ç·šå—è¡Œ</name>
 		<sound href="gokankobo5a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000008}">
-		<name>”ª‰¤Žq‰w5”Ôü</name>
+		<name>å…«çŽ‹å­é§…5ç•ªç·š</name>
 		<sound href="gokankobo3c.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000208}">
-		<name>‰±ì‰w</name>
+		<name>æ¡¶å·é§…</name>
 		<sound href="gokankobo3a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000009}">
-		<name>“Œ‹ž‰w‹ž•l“Œ–kü</name>
+		<name>æ±äº¬é§…äº¬æµœæ±åŒ—ç·š</name>
 		<sound href="gokankobo4a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000010}">
-		<name>“Œ‹ž‰wŽRŽèü</name>
+		<name>æ±äº¬é§…å±±æ‰‹ç·š</name>
 		<sound href="gokankobo5c.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000011}">
-		<name>Œä’ƒƒm…‰w2”Ôü</name>
+		<name>å¾¡èŒ¶ãƒŽæ°´é§…2ç•ªç·š</name>
 		<sound href="gokankobo7c.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000012}">
-		<name>“Œ‹ž‰w1”Ôü‘¼</name>
+		<name>æ±äº¬é§…1ç•ªç·šä»–</name>
 		<sound href="gokankobo8a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000013}">
-		<name>Œä’ƒƒm…‰w3”Ôü</name>
+		<name>å¾¡èŒ¶ãƒŽæ°´é§…3ç•ªç·š</name>
 		<sound href="gokankobo9a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000014}">
-		<name>ƒVƒ“ƒRƒy[ƒVƒ‡ƒ“</name>
+		<name>ã‚·ãƒ³ã‚³ãƒšãƒ¼ã‚·ãƒ§ãƒ³</name>
 		<sound href="higashiomiya1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000015}">
-		<name>–k—¤’n•û</name>
+		<name>åŒ—é™¸åœ°æ–¹</name>
 		<sound href="hokuriku-d.wav" />
 	</contribution>
 
@@ -140,62 +140,62 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000017}">
-		<name>V‚½‚È‹Gß</name>
+		<name>æ–°ãŸãªå­£ç¯€</name>
 		<sound href="isesaki.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000018}">
-		<name>‰Ä‚Ì‰_(Ž…‹›ì‰w)</name>
+		<name>å¤ã®é›²(ç³¸é­šå·é§…)</name>
 		<sound href="itoigawa.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000020}">
-		<name>Š—“csi‹È1</name>
+		<name>è’²ç”°è¡Œé€²æ›²1</name>
 		<sound href="kamataN.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000021}">
-		<name>Š—“csi‹È2</name>
+		<name>è’²ç”°è¡Œé€²æ›²2</name>
 		<sound href="kamataS.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000022}">
-		<name>ì‰z‰w</name>
+		<name>å·è¶Šé§…</name>
 		<sound href="kawagoe.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000023}">
-		<name>–kçZ‰w1”Ôü</name>
+		<name>åŒ—åƒä½é§…1ç•ªç·š</name>
 		<sound href="kitasenju1c.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000023}">
-		<name>‹Œ–kçZ‰w1”Ôü</name>
+		<name>æ—§åŒ—åƒä½é§…1ç•ªç·š</name>
 		<sound href="kitasenju1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000024}">
-		<name>–kçZ‰w2”Ôü</name>
+		<name>åŒ—åƒä½é§…2ç•ªç·š</name>
 		<sound href="kitasenju2b.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000025}">
-		<name>–kçZ‰w3”Ôü</name>
+		<name>åŒ—åƒä½é§…3ç•ªç·š</name>
 		<sound href="kitasenju3b.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000027}">
-		<name>–qê‚Ì’©</name>
+		<name>ç‰§å ´ã®æœ</name>
 		<sound href="kuki3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000028}">
-		<name>…ŒË‰w3¥4”Ôü(“ú–{’ë‰€‚Ì…‚Æ‘–Ø)</name>
+		<name>æ°´æˆ¸é§…3ï½¥4ç•ªç·š(æ—¥æœ¬åº­åœ’ã®æ°´ã¨è‰æœ¨)</name>
 		<sound href="mitoB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000030}">
-		<name>‰Ä‚ª—ˆ‚ê‚Î</name>
+		<name>å¤ãŒæ¥ã‚Œã°</name>
 		<sound href="musashi-takahagi1.wav" />
 	</contribution>
 
@@ -205,42 +205,42 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000032}">
-		<name>ü˜H‚Ì”Þ•û</name>
+		<name>ç·šè·¯ã®å½¼æ–¹</name>
 		<sound href="nippori4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000033}">
-		<name>bell‚Ì‹¿‚«</name>
+		<name>bellã®éŸ¿ã</name>
 		<sound href="okabe.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000034}">
-		<name>‘åãŠÂóü”­ŽÔ</name>
+		<name>å¤§é˜ªç’°çŠ¶ç·šç™ºè»Š</name>
 		<sound href="osakaloop-d.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000035}">
-		<name>‘åè‰w1”Ôü</name>
+		<name>å¤§å´Žé§…1ç•ªç·š</name>
 		<sound href="osaki1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000036}">
-		<name>‘Š–Íü</name>
+		<name>ç›¸æ¨¡ç·š</name>
 		<sound href="sagami2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000037}">
-		<name>’©‚ÌÃ‚¯‚³</name>
+		<name>æœã®é™ã‘ã•</name>
 		<sound href="saitama-shintoshin3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000038}">
-		<name>H÷</name>
+		<name>ç§‹æ¡œ</name>
 		<sound href="shimmachi.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000039}">
-		<name>•iì‰w3”Ôü</name>
+		<name>å“å·é§…3ç•ªç·š</name>
 		<sound href="shinagawa3.wav" />
 	</contribution>
 
@@ -250,17 +250,17 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000041}">
-		<name>‰“‚¢Â‹ó</name>
+		<name>é ã„é’ç©º</name>
 		<sound href="shinjuku03.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000042}">
-		<name>‰ÄF‚ÌŽžŠÔ</name>
+		<name>å¤è‰²ã®æ™‚é–“</name>
 		<sound href="shinjuku04.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000043}">
-		<name>”ü‚µ‚«‹u</name>
+		<name>ç¾Žã—ãä¸˜</name>
 		<sound href="shinjuku05.wav" />
 	</contribution>
 
@@ -270,32 +270,32 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000044}">
-		<name>ŠCŠÝ’Ê‚è</name>
+		<name>æµ·å²¸é€šã‚Š</name>
 		<sound href="shinjuku07.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000045}">
-		<name>¬ì‚Ì‚¹‚¹‚ç‚¬</name>
+		<name>å°å·ã®ã›ã›ã‚‰ãŽ</name>
 		<sound href="shinjuku09.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-000000000x}">
-		<name>–ØX‚Ì–ÚŠo‚ß</name>
+		<name>æœ¨ã€…ã®ç›®è¦šã‚</name>
 		<sound href="shinjuku10.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000047}">
-		<name>ƒƒƒfƒB(ƒVƒ‡[ƒg)</name>
+		<name>ãƒ¡ãƒ­ãƒ‡ã‚£(ã‚·ãƒ§ãƒ¼ãƒˆ)</name>
 		<sound href="musashinoA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000047}">
-		<name>ƒƒƒfƒB(ƒƒ“ƒO)</name>
+		<name>ãƒ¡ãƒ­ãƒ‡ã‚£(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="fuchuu3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000048}">
-		<name>‹Œ•{’†–{’¬‰w3”Ôü</name>
+		<name>æ—§åºœä¸­æœ¬ç”ºé§…3ç•ªç·š</name>
 		<sound href="fuchuu3-2.wav" />
 	</contribution>
 
@@ -305,42 +305,42 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000048}">
-		<name>ƒAƒ}ƒŠƒŠƒX</name>
+		<name>ã‚¢ãƒžãƒªãƒªã‚¹</name>
 		<sound href="tachikawa4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000049}">
-		<name>t‘Ò‚¿•—</name>
+		<name>æ˜¥å¾…ã¡é¢¨</name>
 		<sound href="tachikawa8a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000250}">
-		<name>“S˜rƒAƒgƒ€1</name>
+		<name>é‰„è…•ã‚¢ãƒˆãƒ 1</name>
 		<sound href="takadanobaba1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000050}">
-		<name>“S˜rƒAƒgƒ€2</name>
+		<name>é‰„è…•ã‚¢ãƒˆãƒ 2</name>
 		<sound href="takadanobaba2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000051}">
-		<name>Žl‹G ‘æˆêŠyÍutv</name>
+		<name>å››å­£ ç¬¬ä¸€æ¥½ç« ã€Œæ˜¥ã€</name>
 		<sound href="takao2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000052}">
-		<name>Žl‹G ‘æŽOŠyÍuHv</name>
+		<name>å››å­£ ç¬¬ä¸‰æ¥½ç« ã€Œç§‹ã€</name>
 		<sound href="takao4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000053}">
-		<name>•—‚Æ‹¤‚É</name>
+		<name>é¢¨ã¨å…±ã«</name>
 		<sound href="teichiku114.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000054}">
-		<name>àŠ‚ß‚­ŠX•À‚Ý</name>
+		<name>ç…Œã‚ãè¡—ä¸¦ã¿</name>
 		<sound href="teichiku135.wav" />
 	</contribution>
 
@@ -350,57 +350,57 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000056}">
-		<name>ƒR[ƒ‰ƒ‹ƒŠ[ƒt</name>
+		<name>ã‚³ãƒ¼ãƒ©ãƒ«ãƒªãƒ¼ãƒ•</name>
 		<sound href="teichiku221.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000057}">
-		<name>¯‹ó‚Ì‰º</name>
+		<name>æ˜Ÿç©ºã®ä¸‹</name>
 		<sound href="teichiku226.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000058}">
-		<name>“ì•—‚Ìs•û</name>
+		<name>å—é¢¨ã®è¡Œæ–¹</name>
 		<sound href="teichiku229.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000059}">
-		<name>tˆê”Ô</name>
+		<name>æ˜¥ä¸€ç•ª</name>
 		<sound href="teichiku231.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000060}">
-		<name>ƒXƒvƒŠƒ“ƒOƒ{ƒbƒNƒX(ƒƒ“ƒO)</name>
+		<name>ã‚¹ãƒ—ãƒªãƒ³ã‚°ãƒœãƒƒã‚¯ã‚¹(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="teichiku232.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000061}">
-		<name>ƒXƒvƒŠƒ“ƒOƒ{ƒbƒNƒX(ƒVƒ‡[ƒg)</name>
+		<name>ã‚¹ãƒ—ãƒªãƒ³ã‚°ãƒœãƒƒã‚¯ã‚¹(ã‚·ãƒ§ãƒ¼ãƒˆ)</name>
 		<sound href="teichiku232-2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000062}">
-		<name>“Œ–kVŠ²üŽÔ“àƒƒƒfƒB[</name>
+		<name>æ±åŒ—æ–°å¹¹ç·šè»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="tohoku.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000019}">
-		<name>ã‰zVŠ²üŽÔ“àƒƒƒfƒB[</name>
+		<name>ä¸Šè¶Šæ–°å¹¹ç·šè»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="joetsu.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000063}">
-		<name>ƒ€[ƒ“ƒŠƒo[</name>
+		<name>ãƒ ãƒ¼ãƒ³ãƒªãƒãƒ¼</name>
 		<sound href="tohoku3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000064}">
-		<name>‚·‚Ý‚ê‚Ì‰Ôç‚­ </name>
+		<name>ã™ã¿ã‚Œã®èŠ±å’²ãé ƒ</name>
 		<sound href="tohoku6.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000065}">
-		<name>ƒzƒŠƒfƒB</name>
+		<name>ãƒ›ãƒªãƒ‡ã‚£</name>
 		<sound href="totsuka4.wav" />
 	</contribution>
 
@@ -415,7 +415,7 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000068}">
-		<name>ˆÀ’†Y–¼‰w</name>
+		<name>å®‰ä¸­æ¦›åé§…</name>
 		<sound href="toyomedialinks5.wav" />
 	</contribution>
 
@@ -425,318 +425,318 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000070}">
-		<name>t</name>
+		<name>æ˜¥</name>
 		<sound href="unipex2c.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000071}">
-		<name>´—¬</name>
+		<name>æ¸…æµ</name>
 		<sound href="unipex3b.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000072}">
-		<name>‚Œ´(’á‰¹)</name>
+		<name>é«˜åŽŸ(ä½ŽéŸ³)</name>
 		<sound href="unipex5b.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000272}">
-		<name>‚Œ´(‚‰¹)</name>
+		<name>é«˜åŽŸ(é«˜éŸ³)</name>
 		<sound href="unipex5c.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000073}">
-		<name>‚±‚±‚ë</name>
+		<name>ã“ã“ã‚</name>
 		<sound href="unipex7.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000074}">
-		<name>Žl‹G-ˆ¤‚µ‚«Žq‹Ÿ‚½‚¿‚Ö(ƒƒ“ƒO)</name>
+		<name>å››å­£-æ„›ã—ãå­ä¾›ãŸã¡ã¸(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="unipex8.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000075}">
-		<name>Žl‹G-ˆ¤‚µ‚«Žq‹Ÿ‚½‚¿‚Ö(ƒVƒ‡[ƒg)</name>
+		<name>å››å­£-æ„›ã—ãå­ä¾›ãŸã¡ã¸(ã‚·ãƒ§ãƒ¼ãƒˆ)</name>
 		<sound href="unipex8-2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000076}">
-		<name>‰ÔŠ}‰¹“ª</name>
+		<name>èŠ±ç¬ éŸ³é ­</name>
 		<sound href="yamagata.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000077}">
-		<name>ŒÃ‚¢ƒIƒ‹ƒS[ƒ‹</name>
+		<name>å¤ã„ã‚ªãƒ«ã‚´ãƒ¼ãƒ«</name>
 		<sound href="yoyogi4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000301}">
-		<name>‰Ô‚Æ‹ó</name>
+		<name>èŠ±ã¨ç©º</name>
 		<sound href="abiko5.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000302}">
-		<name>‚ ‚¨‚Î’Ê(ƒƒ“ƒO)</name>
+		<name>ã‚ãŠã°é€š(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="aobadori.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000303}">
-		<name>Boso View ExpressŽÔ“à</name>
+		<name>Boso View Expressè»Šå†…</name>
 		<sound href="boso.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000304}">
-		<name>Šƒ–è6”Ôü</name>
+		<name>èŒ…ãƒ¶å´Ž6ç•ªç·š</name>
 		<sound href="chigasaki.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000305}">
-		<name>JR–kŠC“¹ŽÔ“àƒƒƒfƒB[</name>
+		<name>JRåŒ—æµ·é“è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="dc3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000306}">
-		<name>ƒJƒVƒIƒyƒAŽÔ“àƒƒƒfƒB[</name>
+		<name>ã‚«ã‚·ã‚ªãƒšã‚¢è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="east3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000307}">
-		<name>“S“¹¥‰ÌŽÔ“àƒƒƒfƒB[1</name>
+		<name>é‰„é“å”±æ­Œè»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼1</name>
 		<sound href="east4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000308}">
-		<name>485ŒnŽÔ“àƒƒƒfƒB[(t‚Ì‰Ì)</name>
+		<name>485ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(æ˜¥ã®æ­Œ)</name>
 		<sound href="east5.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000309}">
-		<name>485ŒnŽÔ“àƒƒƒfƒB[(t)</name>
+		<name>485ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(æ˜¥)</name>
 		<sound href="east6.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000310}">
-		<name>485ŒnŽÔ“àƒƒƒfƒB[(Žå‚æl‚Ì–]‚Ý‚ÌŠì‚Ñ‚æ)</name>
+		<name>485ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(ä¸»ã‚ˆäººã®æœ›ã¿ã®å–œã³ã‚ˆ)</name>
 		<sound href="east7.wav" />
 	</contribution>
 
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000311}">
-		<name>485ŒnŽÔ“àƒƒƒfƒB[(”ü‚µ‚­Â‚«ƒhƒiƒE)</name>
+		<name>485ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(ç¾Žã—ãé’ããƒ‰ãƒŠã‚¦)</name>
 		<sound href="east8.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000312}">
-		<name>“¡‘ò‰w4”Ôü</name>
+		<name>è—¤æ²¢é§…4ç•ªç·š</name>
 		<sound href="fujisawaA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000313}">
-		<name>“¡‘ò‰w3”Ôü</name>
+		<name>è—¤æ²¢é§…3ç•ªç·š</name>
 		<sound href="fujisawaB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000313}-2">
-		<name>“oŒË‰w</name>
+		<name>ç™»æˆ¸é§…</name>
 		<sound href="noborito1.wav" />
 	</contribution>
 	
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000314}">
-		<name>189ŒnŽÔ“àƒƒƒfƒB[(‚Ó‚é‚³‚Æ)</name>
+		<name>189ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(ãµã‚‹ã•ã¨)</name>
 		<sound href="furusato.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000315}">
-		<name>“Œ‹ž‰w2”Ôü</name>
+		<name>æ±äº¬é§…2ç•ªç·š</name>
 		<sound href="gokankobo1c.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000316}">
-		<name>ã‰w</name>
+		<name>å¹ä¸Šé§…</name>
 		<sound href="gokankobo4c.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000317}">
-		<name>”ª‰¤Žq‰w1”Ôü</name>
+		<name>å…«çŽ‹å­é§…1ç•ªç·š</name>
 		<sound href="gokankobo6a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000318}">
-		<name>’·–ì‰w12¥14”Ôü</name>
+		<name>é•·é‡Žé§…12ï½¥14ç•ªç·š</name>
 		<sound href="gokankobo8c.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000318}-2">
-		<name>’·–ì‰wÝ—ˆü”­ŽÔƒƒƒfƒB[</name>
+		<name>é•·é‡Žé§…åœ¨æ¥ç·šç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="nagano1A.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000319}">
-		<name>¼–{‰w</name>
+		<name>æ¾æœ¬é§…</name>
 		<sound href="gokankobo8m.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000320}">
-		<name>Œ´h‰w1”Ôü</name>
+		<name>åŽŸå®¿é§…1ç•ªç·š</name>
 		<sound href="harajuku1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000321}">
-		<name>Œ´h‰w2”Ôü</name>
+		<name>åŽŸå®¿é§…2ç•ªç·š</name>
 		<sound href="harajuku2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000322}">
-		<name>“ú–ì‰w1”Ôü</name>
+		<name>æ—¥é‡Žé§…1ç•ªç·š</name>
 		<sound href="hino1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000323}">
-		<name>ƒX[ƒp[‚Ð‚½‚¿ŽÔ“àƒƒƒfƒB[</name>
+		<name>ã‚¹ãƒ¼ãƒ‘ãƒ¼ã²ãŸã¡è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="hitachi.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000324}">
-		<name>‚¢‚í‚«‰w1¥2”Ôü(‚Ü‚·)</name>
+		<name>ã„ã‚ãé§…1ï½¥2ç•ªç·š(ã¾ã™)</name>
 		<sound href="iwakiA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000325}">
-		<name>‚¢‚í‚«‰w3¥4”Ôü(Šy‹»‚ÌŽž)</name>
+		<name>ã„ã‚ãé§…3ï½¥4ç•ªç·š(æ¥½èˆˆã®æ™‚)</name>
 		<sound href="iwakiB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000326}">
-		<name>‚¢‚í‚«‰w5¥6”Ôü(t‚Ì‰Ì)</name>
+		<name>ã„ã‚ãé§…5ï½¥6ç•ªç·š(æ˜¥ã®æ­Œ)</name>
 		<sound href="iwakiC.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000326}-2">
-		<name>ˆéŒ´‰w(Žµ‚Â‚ÌŽq)</name>
+		<name>ç£¯åŽŸé§…(ä¸ƒã¤ã®å­)</name>
 		<sound href="isohara1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000327}">
-		<name>313Œn”­ŽÔƒ`ƒƒƒCƒ€</name>
+		<name>313ç³»ç™ºè»Šãƒãƒ£ã‚¤ãƒ </name>
 		<sound href="jr313.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000328}">
-		<name>b•{‰w1”Ôü</name>
+		<name>ç”²åºœé§…1ç•ªç·š</name>
 		<sound href="kawagoe1a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000329}">
-		<name>b•{‰w2¥3”Ôü</name>
+		<name>ç”²åºœé§…2ï½¥3ç•ªç·š</name>
 		<sound href="kawagoe2a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000330}">
-		<name>ì‰zü1</name>
+		<name>å·è¶Šç·š1</name>
 		<sound href="kawagoe3b.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000331}">
-		<name>ì‰zü2</name>
+		<name>å·è¶Šç·š2</name>
 		<sound href="kawagoe4b.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000332}">
-		<name>“Œ‹ž‰w‹ž—tü(ƒVƒ‡[ƒg)</name>
+		<name>æ±äº¬é§…äº¬è‘‰ç·š(ã‚·ãƒ§ãƒ¼ãƒˆ)</name>
 		<sound href="keiyo.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000332}">
-		<name>“Œ‹ž‰w‹ž—tü(ƒƒ“ƒO)</name>
+		<name>æ±äº¬é§…äº¬è‘‰ç·š(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="keiyo2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000333}">
-		<name>…ŒË‰w1¥2”Ôü(‰‰Ä‚Ìá‰ð‚¯‚Ì¬ì‚Ì‚¹‚¹‚ç‚¬)</name>
+		<name>æ°´æˆ¸é§…1ï½¥2ç•ªç·š(åˆå¤ã®é›ªè§£ã‘ã®å°å·ã®ã›ã›ã‚‰ãŽ)</name>
 		<sound href="mitoA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000334}">
-		<name>…ŒË‰w5¥6”Ôü(‘å“s‰ï‚ÌŽG“¥‚Ì’†‚Å•·‚±‚¦‚éƒ`ƒƒƒCƒ€)</name>
+		<name>æ°´æˆ¸é§…5ï½¥6ç•ªç·š(å¤§éƒ½ä¼šã®é›‘è¸ã®ä¸­ã§èžã“ãˆã‚‹ãƒãƒ£ã‚¤ãƒ )</name>
 		<sound href="mitoC.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000335}">
-		<name>…ŒË‰w7”Ôü(‘¾•½—m‚ÌŠCŠÝ‚Å‚Ì¶–½‚Ì’a¶)</name>
+		<name>æ°´æˆ¸é§…7ç•ªç·š(å¤ªå¹³æ´‹ã®æµ·å²¸ã§ã®ç”Ÿå‘½ã®èª•ç”Ÿ)</name>
 		<sound href="mitoD.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000336}">
-		<name>¬“c‹ó`‰w</name>
+		<name>æˆç”°ç©ºæ¸¯é§…</name>
 		<sound href="narita-airport.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000337}">
-		<name>‚Ì‚¼‚ÝŽÔ“àƒƒƒfƒB[1</name>
+		<name>ã®ãžã¿è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼1</name>
 		<sound href="nozomi1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000338}">
-		<name>‚Ì‚¼‚ÝŽÔ“àƒƒƒfƒB[2</name>
+		<name>ã®ãžã¿è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼2</name>
 		<sound href="nozomi2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000339}">
-		<name>‘åè‰w2”Ôü(ŠC‚Ì‰w)</name>
+		<name>å¤§å´Žé§…2ç•ªç·š(æµ·ã®é§…)</name>
 		<sound href="osaki2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000340}">
-		<name>‘åè‰w3”Ôü</name>
+		<name>å¤§å´Žé§…3ç•ªç·š</name>
 		<sound href="osaki3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000341}">
-		<name>‘åè‰w4”Ôü</name>
+		<name>å¤§å´Žé§…4ç•ªç·š</name>
 		<sound href="osaki4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000341}-2">
-		<name>”‰w1”Ôü</name>
+		<name>æŸé§…1ç•ªç·š</name>
 		<sound href="kashiwa1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000341}-3">
-		<name>”‰w3”Ôü</name>
+		<name>æŸé§…3ç•ªç·š</name>
 		<sound href="kashiwa3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000342}">
-		<name>Šó–]‚Ì‚Ü‚¿1</name>
+		<name>å¸Œæœ›ã®ã¾ã¡1</name>
 		<sound href="saitama1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000343}">
-		<name>Šó–]‚Ì‚Ü‚¿2(ƒƒ“ƒO)</name>
+		<name>å¸Œæœ›ã®ã¾ã¡2(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="saitama2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000344}">
-		<name>Šó–]‚Ì‚Ü‚¿2(ƒVƒ‡[ƒg)</name>
+		<name>å¸Œæœ›ã®ã¾ã¡2(ã‚·ãƒ§ãƒ¼ãƒˆ)</name>
 		<sound href="saitama2-2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000345}">
-		<name>å‘ä‰wÝ—ˆü(ƒƒ“ƒO)</name>
+		<name>ä»™å°é§…åœ¨æ¥ç·š(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="sendai_lA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000346}">
-		<name>‰Ô‚Ì‚Ù‚±‚ë‚Ñ</name>
+		<name>èŠ±ã®ã»ã“ã‚ã³</name>
 		<sound href="shibuya2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000347}">
-		<name>•iì‰w“S“¹¥‰Ì</name>
+		<name>å“å·é§…é‰„é“å”±æ­Œ</name>
 		<sound href="shinagawa.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000348}">
-		<name>189ŒnŽÔ“àƒƒƒfƒB[(M”Z‚Ì‘)</name>
+		<name>189ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(ä¿¡æ¿ƒã®å›½)</name>
 		<sound href="shinano.wav" />
 	</contribution>
 
@@ -746,542 +746,542 @@
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000350}">
-		<name>189ŒnŽÔ“àƒƒƒfƒB[(‚¿‚å‚Á‚Æ‚¾‚¯ƒXƒgƒŒƒ“ƒWƒƒ[)</name>
+		<name>189ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(ã¡ã‚‡ã£ã¨ã ã‘ã‚¹ãƒˆãƒ¬ãƒ³ã‚¸ãƒ£ãƒ¼)</name>
 		<sound href="stranger.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000351}">
-		<name>‹{‰w1”Ôü</name>
+		<name>é›€å®®é§…1ç•ªç·š</name>
 		<sound href="suzumenomiyaA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000352}">
-		<name>‹{‰w2”Ôü</name>
+		<name>é›€å®®é§…2ç•ªç·š</name>
 		<sound href="suzumenomiyaB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000353}">
-		<name>189ŒnŽÔ“àƒƒƒfƒB[(•“cß)</name>
+		<name>189ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(æ­¦ç”°ç¯€)</name>
 		<sound href="takeda.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000354}">
-		<name>“S“¹¥‰ÌŽÔ“àƒƒƒfƒB[2</name>
+		<name>é‰„é“å”±æ­Œè»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼2</name>
 		<sound href="tennoji.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000455}">
-		<name>•lç’¹</name>
+		<name>æµœåƒé³¥</name>
 		<sound href="tohoku2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000355}">
-		<name>ƒAƒ}ƒŠƒŠƒX(ƒeƒ“ƒ|‚ª‘¬‚¢)</name>
+		<name>ã‚¢ãƒžãƒªãƒªã‚¹(ãƒ†ãƒ³ãƒãŒé€Ÿã„)</name>
 		<sound href="tohoku5A.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000356}">
-		<name>‚Ð‚©‚èŽÔ“àƒƒƒfƒB[1</name>
+		<name>ã²ã‹ã‚Šè»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼1</name>
 		<sound href="tokaido1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000357}">
-		<name>‚Ð‚©‚èŽÔ“àƒƒƒfƒB[2</name>
+		<name>ã²ã‹ã‚Šè»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼2</name>
 		<sound href="tokaido2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000358}">
-		<name>Cielo Estrellado(ã–ì‰w)</name>
+		<name>Cielo Estrellado(ä¸Šé‡Žé§…)</name>
 		<sound href="toyomedialinks3l.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000359}">
-		<name>Verde Rayo(‚‰¹)</name>
+		<name>Verde Rayo(é«˜éŸ³)</name>
 		<sound href="toyomedialinks4e.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000360}">
-		<name>”q“‡‰w5”Ôü</name>
+		<name>æ‹å³¶é§…5ç•ªç·š</name>
 		<sound href="toyomedialinks6.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000361}">
-		<name>‚«‚ç‚«‚ç¯•Ï‘t‹È</name>
+		<name>ãã‚‰ãã‚‰æ˜Ÿå¤‰å¥æ›²</name>
 		<sound href="tsuchiuraA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000362}">
-		<name>ƒƒ“ƒh K.485</name>
+		<name>ãƒ­ãƒ³ãƒ‰ K.485</name>
 		<sound href="tsuchiuraB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000363}">
-		<name>‚¹‚¹‚ç‚¬</name>
+		<name>ã›ã›ã‚‰ãŽ</name>
 		<sound href="unipex1b.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000364}">
-		<name>‰_‚ð—F‚Æ‚µ‚Ä</name>
+		<name>é›²ã‚’å‹ã¨ã—ã¦</name>
 		<sound href="unipex4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000365}">
-		<name>‘Œ´</name>
+		<name>è‰åŽŸ</name>
 		<sound href="unipex6a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000366}">
-		<name>189ŒnŽÔ“àƒƒƒfƒB[(áŽRŽ^‰Ì)</name>
+		<name>189ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(é›ªå±±è³›æ­Œ)</name>
 		<sound href="yukiyama.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000367}">
-		<name>ƒX[ƒp[‚ ‚¸‚³ŽÔ“àƒƒƒfƒB[</name>
+		<name>ã‚¹ãƒ¼ãƒ‘ãƒ¼ã‚ãšã•è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="651-ch1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000368}">
-		<name>JR‹ãBŽÔ“àƒƒƒfƒB[(3‰¹)</name>
+		<name>JRä¹å·žè»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(3éŸ³)</name>
 		<sound href="jrk_chime_a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000369}">
-		<name>ƒhƒ‰‚¦‚à‚ñŠC’ê—ñŽÔŽÔ“àƒƒƒfƒB[</name>
+		<name>ãƒ‰ãƒ©ãˆã‚‚ã‚“æµ·åº•åˆ—è»Šè»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="kaikyochimeb.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000370}">
-		<name>‹qŽÔ•W€ŽÔ“àƒƒƒfƒB[</name>
+		<name>å®¢è»Šæ¨™æº–è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="pc_chime.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}">
-		<name>ƒTƒ“ƒ_[ƒo[ƒhŽÔ“àƒƒƒfƒB[</name>
+		<name>ã‚µãƒ³ãƒ€ãƒ¼ãƒãƒ¼ãƒ‰è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="C681.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}-2">
-		<name>‚Í‚é‚©ŽÔ“àƒƒƒfƒB[(Žn”­‰w)</name>
+		<name>ã¯ã‚‹ã‹è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(å§‹ç™ºé§…)</name>
 		<sound href="haruka1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}-3">
-		<name>‚Í‚é‚©ŽÔ“àƒƒƒfƒB[(“r’†‰w)</name>
+		<name>ã¯ã‚‹ã‹è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(é€”ä¸­é§…)</name>
 		<sound href="haruka2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}-4">
-		<name>ƒX[ƒp[‚Í‚­‚ÆŽÔ“àƒƒƒfƒB[1</name>
+		<name>ã‚¹ãƒ¼ãƒ‘ãƒ¼ã¯ãã¨è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼1</name>
 		<sound href="hakuto1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000371}-5">
-		<name>ƒX[ƒp[‚Í‚­‚ÆŽÔ“àƒƒƒfƒB[2</name>
+		<name>ã‚¹ãƒ¼ãƒ‘ãƒ¼ã¯ãã¨è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼2</name>
 		<sound href="hakuto2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000372}">
-		<name>ƒX[ƒp[–k“lŽÔ“àƒƒƒfƒB[</name>
+		<name>ã‚¹ãƒ¼ãƒ‘ãƒ¼åŒ—æ–—è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="d281_chime.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000372}-2">
-		<name>ƒX[ƒp[–k“lŽÔ“àƒƒƒfƒB[(“ž’…Žž)</name>
+		<name>ã‚¹ãƒ¼ãƒ‘ãƒ¼åŒ—æ–—è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(åˆ°ç€æ™‚)</name>
 		<sound href="hokkaido1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000373}">
-		<name>‚ ‚³‚¬‚èŽÔ“àƒƒƒfƒB[(5‰¹)</name>
+		<name>ã‚ã•ãŽã‚Šè»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(5éŸ³)</name>
 		<sound href="371asagiri-1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000374}">
-		<name>ƒƒCƒhƒrƒ…[ŽÔ“àƒƒƒfƒB[</name>
+		<name>ãƒ¯ã‚¤ãƒ‰ãƒ“ãƒ¥ãƒ¼è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="atami.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000375}">
-		<name>A Sea Bird (ÎŠª‰w•½“ú)</name>
+		<name>A Sea Bird (çŸ³å·»é§…å¹³æ—¥)</name>
 		<sound href="ishinomaki.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000376}">
-		<name>Sea Green (ÎŠª‰w‹x“ú)</name>
+		<name>Sea Green (çŸ³å·»é§…ä¼‘æ—¥)</name>
 		<sound href="ishinomaki2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000377}">
-		<name>‰c’cŠê’¬</name>
+		<name>å–¶å›£èŒ…å ´ç”º</name>
 		<sound href="kayabacho4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000378}">
-		<name>“Œ•“úŒõ‰w(ƒƒ“ƒO)</name>
+		<name>æ±æ­¦æ—¥å…‰é§…(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="nikko.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000379}">
-		<name>“Œ•“úŒõ‰w(ƒVƒ‡[ƒg)</name>
+		<name>æ±æ­¦æ—¥å…‰é§…(ã‚·ãƒ§ãƒ¼ãƒˆ)</name>
 		<sound href="nikko2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000380}">
-		<name>“Œ•ó‘‰w(ƒƒ“ƒO)</name>
+		<name>æ±æ­¦æµ…è‰é§…(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="asakusa.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000381}">
-		<name>“Œ•ó‘‰w(ƒVƒ‡[ƒg)</name>
+		<name>æ±æ­¦æµ…è‰é§…(ã‚·ãƒ§ãƒ¼ãƒˆ)</name>
 		<sound href="asakusa2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000382}">
-		<name>AIZU‚»‚Ì–¼‚Ìî”M</name>
+		<name>AIZUãã®åã®æƒ…ç†±</name>
 		<sound href="aizu.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000383}">
-		<name>223ŒnŽÔ“àƒƒƒfƒB[(ƒƒ“ƒO)</name>
+		<name>223ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(ãƒ­ãƒ³ã‚°)</name>
 		<sound href="223-chb.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000384}">
-		<name>223ŒnŽÔ“àƒƒƒfƒB[(ƒVƒ‡[ƒg)</name>
+		<name>223ç³»è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(ã‚·ãƒ§ãƒ¼ãƒˆ)</name>
 		<sound href="223-cha.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000385}">
-		<name>JRŽl‘ŽÔ“àƒƒƒfƒB[</name>
+		<name>JRå››å›½è»Šå†…ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="jrs-ch1b.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-1000000386}">
-		<name>Water Crown(Žoƒ–è)</name>
+		<name>Water Crown(å§‰ãƒ¶å´Ž)</name>
 		<sound href="anegasaki.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000387}">
-		<name>‹à’¬‰w1”Ôü</name>
+		<name>é‡‘ç”ºé§…1ç•ªç·š</name>
 		<sound href="kanamachi1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000388}">
-		<name>‹à’¬‰w2”Ôü</name>
+		<name>é‡‘ç”ºé§…2ç•ªç·š</name>
 		<sound href="kanamachi2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000389}">
-		<name>ãz–K‰w‘¼</name>
+		<name>ä¸Šè«è¨ªé§…ä»–</name>
 		<sound href="kamisuwa3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000390}">
-		<name>Œyˆä‘ò‰w‘¼</name>
+		<name>è»½äº•æ²¢é§…ä»–</name>
 		<sound href="karuizawa.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000391}">
-		<name>•ŸŽR‰w(•S–œ–{‚Ìƒoƒ‰)</name>
+		<name>ç¦å±±é§…(ç™¾ä¸‡æœ¬ã®ãƒãƒ©)</name>
 		<sound href="fukuyamaA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000392}">
-		<name>•ŸŽR‰w(ŠC)</name>
+		<name>ç¦å±±é§…(æµ·)</name>
 		<sound href="fukuyamaB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000393}">
-		<name>•ŸŽR‰w(‚à‚Ý‚¶)</name>
+		<name>ç¦å±±é§…(ã‚‚ã¿ã˜)</name>
 		<sound href="fukuyamaC.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000394}">
-		<name>•ŸŽR‰w(ƒXƒL[)</name>
+		<name>ç¦å±±é§…(ã‚¹ã‚­ãƒ¼)</name>
 		<sound href="fukuyamaD.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000395}">
-		<name>Š}‰ª‰w(‚ª‚ñ‚Î‚êƒJƒuƒgƒKƒj)</name>
+		<name>ç¬ å²¡é§…(ãŒã‚“ã°ã‚Œã‚«ãƒ–ãƒˆã‚¬ãƒ‹)</name>
 		<sound href="kasaokaA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000396}">
-		<name>Š}‰ª‰w(‘å“‡‚ÌŽP—x‚è)</name>
+		<name>ç¬ å²¡é§…(å¤§å³¶ã®å‚˜è¸Šã‚Š)</name>
 		<sound href="kasaokaB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000397}">
-		<name>L“‡‰w1</name>
+		<name>åºƒå³¶é§…1</name>
 		<sound href="hiroshimaA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000398}">
-		<name>L“‡‰w2</name>
+		<name>åºƒå³¶é§…2</name>
 		<sound href="hiroshimaB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000399}">
-		<name>L“‡‰w3</name>
+		<name>åºƒå³¶é§…3</name>
 		<sound href="hiroshimaC.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000400}">
-		<name>L“‡‰w4</name>
+		<name>åºƒå³¶é§…4</name>
 		<sound href="hiroshimaD.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000401}">
-		<name>‰ªŽR‰w(‚¢‚¢“ú—·—§‚¿)</name>
+		<name>å²¡å±±é§…(ã„ã„æ—¥æ—…ç«‹ã¡)</name>
 		<sound href="okayamaA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000402}">
-		<name>‰ªŽR‰w(‹DŽÔ)</name>
+		<name>å²¡å±±é§…(æ±½è»Š)</name>
 		<sound href="okayamaB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000403}">
-		<name>‰ªŽR‰w(£ŒË‚Ì‰Ô‰Å)</name>
+		<name>å²¡å±±é§…(ç€¬æˆ¸ã®èŠ±å«)</name>
 		<sound href="okayamaC.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000404}">
-		<name>‰ªŽR‰w(ü˜H‚Í‘±‚­‚æ‚Ç‚±‚Ü‚Å‚à)</name>
+		<name>å²¡å±±é§…(ç·šè·¯ã¯ç¶šãã‚ˆã©ã“ã¾ã§ã‚‚)</name>
 		<sound href="okayamaD.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000405}">
-		<name>‰ªŽR‰w(“‘¾˜Y)</name>
+		<name>å²¡å±±é§…(æ¡ƒå¤ªéƒŽ)</name>
 		<sound href="okayamaE.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000406}">
-		<name>”ö“¹‰w(‚Ó‚é‚³‚Æ)</name>
+		<name>å°¾é“é§…(ãµã‚‹ã•ã¨)</name>
 		<sound href="onomichi1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000407}">
-		<name>”ö“¹‰w(‚í‚ê‚ÍŠC‚ÌŽq)</name>
+		<name>å°¾é“é§…(ã‚ã‚Œã¯æµ·ã®å­)</name>
 		<sound href="onomichi2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000408}">
-		<name>–h•{‰w“ž’…ƒƒƒfƒB[</name>
+		<name>é˜²åºœé§…åˆ°ç€ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="hofu-a.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000409}">
-		<name>ŠÖ¼‹ó`‰w•’ÊE‰õ‘¬”­ŽÔƒƒƒfƒB[</name>
+		<name>é–¢è¥¿ç©ºæ¸¯é§…æ™®é€šãƒ»å¿«é€Ÿç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="kanku-3d.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000410}">
-		<name>ŠÖ¼‹ó`‰w•’ÊE“Á‹}‚Í‚é‚©”­ŽÔƒƒƒfƒB[</name>
+		<name>é–¢è¥¿ç©ºæ¸¯é§…æ™®é€šãƒ»ç‰¹æ€¥ã¯ã‚‹ã‹ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="kanku-4d.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000411}">
-		<name>ŽOŒ´‰w</name>
+		<name>ä¸‰åŽŸé§…</name>
 		<sound href="mihara.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000411}-2">
-		<name>‰F–ì‰w</name>
+		<name>å®‡é‡Žé§…</name>
 		<sound href="uno.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000501}">
-		<name>ŠÖ“Œ“S“¹</name>
+		<name>é–¢æ±é‰„é“</name>
 		<sound href="kantetsu.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000502}">
-		<name>‹ž‹}Ú‹ßƒƒƒfƒB[1</name>
+		<name>äº¬æ€¥æŽ¥è¿‘ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼1</name>
 		<sound href="keikyuA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000503}">
-		<name>‹ž‹}Ú‹ßƒƒƒfƒB[2</name>
+		<name>äº¬æ€¥æŽ¥è¿‘ãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼2</name>
 		<sound href="keikyuB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000504}">
-		<name>¼•”­ŽÔƒƒƒfƒB[1</name>
+		<name>è¥¿æ­¦ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼1</name>
 		<sound href="seibuA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000505}">
-		<name>¼•”­ŽÔƒƒƒfƒB[2</name>
+		<name>è¥¿æ­¦ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼2</name>
 		<sound href="seibuB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000506}">
-		<name>¼•”­ŽÔƒƒƒfƒB[3</name>
+		<name>è¥¿æ­¦ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼3</name>
 		<sound href="seibuC.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000507}">
-		<name>¼•”­ŽÔƒƒƒfƒB[4</name>
+		<name>è¥¿æ­¦ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼4</name>
 		<sound href="seibuD.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000508}">
-		<name>¼•”­ŽÔƒƒƒfƒB[5</name>
+		<name>è¥¿æ­¦ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼5</name>
 		<sound href="seibuE.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000509}">
-		<name>¼•”­ŽÔƒƒƒfƒB[6</name>
+		<name>è¥¿æ­¦ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼6</name>
 		<sound href="seibuF.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000510}">
-		<name>” ª“oŽR“S“¹1</name>
+		<name>ç®±æ ¹ç™»å±±é‰„é“1</name>
 		<sound href="hakonetozan1A.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000511}">
-		<name>” ª“oŽR“S“¹2</name>
+		<name>ç®±æ ¹ç™»å±±é‰„é“2</name>
 		<sound href="hakonetozan1B.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000512}">
-		<name>” ª“oŽR“S“¹3</name>
+		<name>ç®±æ ¹ç™»å±±é‰„é“3</name>
 		<sound href="hakonetozan2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000513}">
-		<name>¬“c‹}2000ŒnæŽÔ‘£i‰¹</name>
+		<name>å°ç”°æ€¥2000ç³»ä¹—è»Šä¿ƒé€²éŸ³</name>
 		<sound href="odakyu2000.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000514}">
-		<name>‰bŽR“d“S”­ŽÔƒƒƒfƒB[</name>
+		<name>å¡å±±é›»é‰„ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="eizan.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000515}">
-		<name>‹ž“sŽsŒð’Ê‹Ç“Œ¼ü(‘çŒíŽ›‚Ìéò)</name>
+		<name>äº¬éƒ½å¸‚äº¤é€šå±€æ±è¥¿ç·š(é†é†å¯ºã®é¶¯)</name>
 		<sound href="ktozai1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000516}">
-		<name>‹ž“sŽsŒð’Ê‹Ç“Œ¼ü(tŠJ‚«)</name>
+		<name>äº¬éƒ½å¸‚äº¤é€šå±€æ±è¥¿ç·š(æ˜¥é–‹ã)</name>
 		<sound href="ktozai2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000517}">
-		<name>‹ž“sŽsŒð’Ê‹Ç“Œ¼ü(ŒÃ“s‚Ì’©èÉ)</name>
+		<name>äº¬éƒ½å¸‚äº¤é€šå±€æ±è¥¿ç·š(å¤éƒ½ã®æœé„)</name>
 		<sound href="ktozai3.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000518}">
-		<name>‹ž“sŽsŒð’Ê‹Ç“Œ¼ü(Žå“°’–‹º‚µ)</name>
+		<name>äº¬éƒ½å¸‚äº¤é€šå±€æ±è¥¿ç·š(è©©ä»™å ‚çŒªè„…ã—)</name>
 		<sound href="ktozai4.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000519}">
-		<name>‘åãŽsŒð’Ê‹Ç1</name>
+		<name>å¤§é˜ªå¸‚äº¤é€šå±€1</name>
 		<sound href="osaka-d1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000520}">
-		<name>‘åãŽsŒð’Ê‹Ç2</name>
+		<name>å¤§é˜ªå¸‚äº¤é€šå±€2</name>
 		<sound href="osaka-d2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000521}">
-		<name>’·–x’ßŒ©—Î’nü1</name>
+		<name>é•·å €é¶´è¦‹ç·‘åœ°ç·š1</name>
 		<sound href="nagahori1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000522}">
-		<name>’·–x’ßŒ©—Î’nü2</name>
+		<name>é•·å €é¶´è¦‹ç·‘åœ°ç·š2</name>
 		<sound href="nagahori2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000523}">
-		<name>‹žã“d“Sˆê”Ê—ñŽÔ”­ŽÔƒƒƒfƒB[</name>
+		<name>äº¬é˜ªé›»é‰„ä¸€èˆ¬åˆ—è»Šç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="keihanA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000524}">
-		<name>‹žã“d“S“Á‹}—ñŽÔ”­ŽÔƒƒƒfƒB[(‹ŽáŠÛ)</name>
+		<name>äº¬é˜ªé›»é‰„ç‰¹æ€¥åˆ—è»Šç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼(ç‰›è‹¥ä¸¸)</name>
 		<sound href="keihanB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000525}">
-		<name>ã‹}”~“c‰w‹ž“sü”­ŽÔƒƒƒfƒB[</name>
+		<name>é˜ªæ€¥æ¢…ç”°é§…äº¬éƒ½ç·šç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="hankyu_kyoto.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000526}">
-		<name>ã‹}”~“c‰w•ó’Ëü”­ŽÔƒƒƒfƒB[</name>
+		<name>é˜ªæ€¥æ¢…ç”°é§…å®å¡šç·šç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="hankyu_takarazuka.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000527}">
-		<name>ã‹}”~“c‰w_ŒËü”­ŽÔƒƒƒfƒB[</name>
+		<name>é˜ªæ€¥æ¢…ç”°é§…ç¥žæˆ¸ç·šç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="hankyu_kobe.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000528}">
-		<name>ã_“d“S”­ŽÔƒƒƒfƒB[1</name>
+		<name>é˜ªç¥žé›»é‰„ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼1</name>
 		<sound href="hanshin-1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000529}">
-		<name>ã_“d“S”­ŽÔƒƒƒfƒB[2</name>
+		<name>é˜ªç¥žé›»é‰„ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼2</name>
 		<sound href="hanshin-2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000530}">
-		<name>ò–k‚‘¬“S“¹”­ŽÔƒƒƒfƒB[1</name>
+		<name>æ³‰åŒ—é«˜é€Ÿé‰„é“ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼1</name>
 		<sound href="sembokuA.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000531}">
-		<name>ò–k‚‘¬“S“¹”­ŽÔƒƒƒfƒB[2</name>
+		<name>æ³‰åŒ—é«˜é€Ÿé‰„é“ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼2</name>
 		<sound href="sembokuB.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000532}">
-		<name>_ŒËŽsŒð’Ê‹ÇŠCŠÝü”­ŽÔƒTƒCƒ“‰¹1</name>
+		<name>ç¥žæˆ¸å¸‚äº¤é€šå±€æµ·å²¸ç·šç™ºè»Šã‚µã‚¤ãƒ³éŸ³1</name>
 		<sound href="kobe_kaigan1d.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000533}">
-		<name>_ŒËŽsŒð’Ê‹ÇŠCŠÝü”­ŽÔƒTƒCƒ“‰¹2</name>
+		<name>ç¥žæˆ¸å¸‚äº¤é€šå±€æµ·å²¸ç·šç™ºè»Šã‚µã‚¤ãƒ³éŸ³2</name>
 		<sound href="kobe_kaigan2d.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000534}">
-		<name>ƒAƒXƒgƒ‰ƒ€ƒ‰ƒCƒ“”­ŽÔƒƒƒfƒB[</name>
+		<name>ã‚¢ã‚¹ãƒˆãƒ©ãƒ ãƒ©ã‚¤ãƒ³ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="astram.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000535}">
-		<name>L“‡“d“S‰¡ì‰w”­ŽÔƒƒƒfƒB[</name>
+		<name>åºƒå³¶é›»é‰„æ¨ªå·é§…ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="hiroden.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000536}">
-		<name>ˆÉ—\“S“¹¼ŽRŽs‰w”­ŽÔƒƒƒfƒB[</name>
+		<name>ä¼Šäºˆé‰„é“æ¾å±±å¸‚é§…ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="matsuyamashi.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000537}">
-		<name>ˆÉ—\“S“¹¼ŽRŽs‰w1”Ôü‹Œ”­ŽÔƒƒƒfƒB[</name>
+		<name>ä¼Šäºˆé‰„é“æ¾å±±å¸‚é§…1ç•ªç·šæ—§ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="matsuyamashi1.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000538}">
-		<name>ˆÉ—\“S“¹¼ŽRŽs‰w2”Ôü‹Œ”­ŽÔƒƒƒfƒB[</name>
+		<name>ä¼Šäºˆé‰„é“æ¾å±±å¸‚é§…2ç•ªç·šæ—§ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="matsuyamashi2.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000539}">
-		<name>ˆÉ—\“S“¹¼ŽRŽs‰w3”Ôü‹Œ”­ŽÔƒƒƒfƒB[</name>
+		<name>ä¼Šäºˆé‰„é“æ¾å±±å¸‚é§…3ç•ªç·šæ—§ç™ºè»Šãƒ¡ãƒ­ãƒ‡ã‚£ãƒ¼</name>
 		<sound href="matsuyamashi3.wav" />
 	</contribution>
 

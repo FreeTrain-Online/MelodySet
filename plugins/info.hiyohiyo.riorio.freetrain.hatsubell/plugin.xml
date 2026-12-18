@@ -1,16 +1,16 @@
-<?xml version="1.0" encoding="Shift_JIS"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <plug-in>
-	<title>‘“S”­ŽÔƒxƒ‹</title>
-	<author>‚è‚¨‚è‚¨</author>
+	<title>å›½é‰„ç™ºè»Šãƒ™ãƒ«</title>
+	<author>ã‚ŠãŠã‚ŠãŠ</author>
 	<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 	
 	<contribution type="trainDepartureBell" id="{riorio-bell-2009-0207-jnrbell}">
-		<name>‘“Sƒxƒ‹A</name>
+		<name>å›½é‰„ãƒ™ãƒ«A</name>
 		<sound href="JNR-bell.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{riorio-bell-2009-0207-jnrbellB}">
-		<name>‘“Sƒxƒ‹B</name>
+		<name>å›½é‰„ãƒ™ãƒ«B</name>
 		<sound href="JNR-bellB.wav" />
 	</contribution>
 
