@@ -790,6 +790,11 @@
 		<sound href="tokaido2.wav" />
 	</contribution>
 
+	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000540}">
+		<name>Gota del Vient(高音)</name>
+		<sound href="toyomedialinks2h.wav" />
+	</contribution>
+
 	<contribution type="trainDepartureBell" id="{ABBD5091-5FC6-45C6-B366-0000000358}">
 		<name>Cielo Estrellado(上野駅)</name>
 		<sound href="toyomedialinks3l.wav" />
