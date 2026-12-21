@@ -1,17 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <plug-in>
-	<title>国鉄発車ベル</title>
-	<author>りおりお</author>
+	<title>JNR Departure Bells</title>
+	<author>Riorio</author>
 	<homepage>http://www.hiyohiyo.info/~riorio/freetrain/</homepage>
 	
 	<contribution type="trainDepartureBell" id="{riorio-bell-2009-0207-jnrbell}">
-		<name>国鉄ベルA</name>
+		<name>JNR Bell A</name>
 		<sound href="JNR-bell.wav" />
 	</contribution>
 
 	<contribution type="trainDepartureBell" id="{riorio-bell-2009-0207-jnrbellB}">
-		<name>国鉄ベルB</name>
+		<name>JNR Bell B</name>
 		<sound href="JNR-bellB.wav" />
 	</contribution>
 
+	<localizations schemaVersion="1" sourceLocale="en">
+		<locale lang="ja">
+			<text field="title" source="JNR Departure Bells">国鉄発車ベル</text>
+			<text field="author" source="Riorio">りおりお</text>
+			<text contribution="{riorio-bell-2009-0207-jnrbell}" field="name" source="JNR Bell A">国鉄ベルA</text>
+			<text contribution="{riorio-bell-2009-0207-jnrbellB}" field="name" source="JNR Bell B">国鉄ベルB</text>
+		</locale>
+	</localizations>
 </plug-in>
