@@ -10,11 +10,11 @@ This package comes from the **FreeTrain EX A-version** project. The upstream Mel
 
 | Plugin | Author | Sounds |
 | --- | --- | --- |
-| [♪発メロセット♪](plugins/Hatsumelo/plugin.xml) (`Hatsumelo`) | いっちー (Icchi) | Departure melodies and chimes from Japanese railway stations and trains |
-| [国鉄発車ベル](plugins/info.hiyohiyo.riorio.freetrain.hatsubell/plugin.xml) | りおりお (Riorio) | Two Japanese National Railways departure bells, 国鉄ベルA and 国鉄ベルB |
+| [♪発メロセット♪](plugins/Hatsumelo/plugin.xml) (`Hatsumelo`) | いっちー (Itchy) | Departure melodies and chimes from Japanese railway stations and trains |
+| [国鉄発車ベル](plugins/info.hiyohiyo.riorio.freetrain.hatsubell/plugin.xml) | りおりお (Riorio) | Two Japanese National Railways departure bells |
 
-The linked plugin manifests record the original titles, author names, and homepage URLs.
-原版の名称、作者名、ホームページのURLは各 `plugin.xml` に記録されています。
+The melodies and chimes are recordings captured in Japan by community members, collected and compiled by Itchy and Riorio.
+The FreeTrain Online project does not claim any copyright of these recording.
 
 ## Changes from the original MelodySet release
 
